@@ -1,0 +1,64 @@
+/* Base font once instead of repeating on many selectors */
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 0; /* Remove default body margin to align header edge-to-edge */
+}
+
+/* Header background should cover and not repeat */
+.main-header {
+  font-size: 100px;
+  font-weight: bold;
+  background-image: url("https://content.codecademy.com/courses/freelance-1/unit-2/pattern.jpeg");
+  background-size: cover;        /* Fill the area without distortion */
+  background-position: center;
+  background-repeat: no-repeat;  /* Avoid tiled patterns unless intended */
+  padding: 50px 0;
+  color: khaki;
+  text-align: center;
+}
+
+.main-header h1 {
+  margin: 0; /* Remove extra spacing inside header */
+}
+
+/* Section labels */
+.brushes,
+.frames,
+.paint {
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Individual section colors kept as-is */
+.brushes { background-color: mediumspringgreen; }
+.frames  { background-color: lightcoral; }
+.paint   { background-color: skyblue; }
+
+/* Body copy */
+.brushes-text,
+.frames-text,
+.paint-text {
+  /* Inherit font-family from body; keep default weight for readability */
+}
+
+/* Consolidate identical price styles to avoid repetition */
+.brushes-preis,
+.frames-preis,
+.paint-preis {
+  font-weight: bold;
+  color: blue; /* Consider a higher-contrast blue if needed */
+}
+
+/* Keep h3 bold as requested */
+h3 {
+  font-weight: bold;
+  margin-bottom: 0.25em; /* Slight tightening improves rhythm */
+}
+
+/* Make images responsive and remove stray gaps */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
